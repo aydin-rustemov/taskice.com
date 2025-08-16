@@ -1,0 +1,500 @@
+{
+    "meta": {
+        "title": "Taskice - Ən Yaxşı İş İdarəetmə Proqramı | Pulsuz Layihə Planlaşdırıcısı",
+        "description": "Taskice ilə işgüzarlığınızı artırın - ən güclü işləri idarə etmə proqramı. Pulsuz layihə planlaşdırması, komanda əməkdaşlığı, Kanban lövhələri, vaxt izləmə və süni intellektlə günlük planlaşdırma.",
+        "keywords": "task, idarəetmə, planlaşdırma, todo, layihə idarəetməsi, məhsuldarlıq, kanban, tapşırıq proqramı",
+        "ogImageAlt": "Taskice - Tapşırıq və Layihə İdarəetmə Proqramı",
+        "category": "Productivity"
+    },
+    "error": {
+        "full_name_min_length": "Ad ən azı 5 hərfdən ibarət olmalıdır.",
+        "invalid_email_format": "Düzgün email formatı daxil edin.",
+        "password_min_length": "Şifrə ən azı 8 simvoldan ibarət olmalıdır.",
+        "confirm_password_min_length": "Təkrar şifrə ən azı 8 simvoldan ibarət olmalıdır.",
+        "passwords_do_not_match": "Şifrələr uyğun gəlmir!",
+        "google_id_token_required": "Google ID Token təmin edilməlidir.",
+        "google_id_token_cannot_be_empty": "Google ID Token boş ola bilməz.",
+        "login_successful": "Giriş uğurludur!",
+        "refresh_token_not_provided": "Refresh token təmin edilməyib.",
+        "token_refreshed_successfully": "Token uğurla yeniləndi.",
+        "logged_out_successfully": "Çıxış olundu.",
+        "email_verified": "Email təsdiqləndi.",
+        "email_sent": "Email göndərildi.",
+        "password_email_sent": "Şifrə sıfırlama emaili göndərildi.",
+        "password_changed_successfully": "Şifrə uğurla dəyişdirildi.",
+        "token_expired_please_relogin": "Tokenin müddəti bitib. Zəhmət olmasa yenidən daxil olun.",
+        "server_error": "Serverdə gözlənilməz xəta baş verdi.",
+        "email_already_registered": "Bu email artıq qeydiyyatdan keçib.",
+        "invalid_email_or_password": "Email və ya şifrə yanlışdır.",
+        "access_denied_invalid_refresh_token": "Giriş qadağandır: etibarsız refresh token!",
+        "access_denied_refresh_token_expired": "Giriş qadağandır: Refresh tokenin vaxtı bitib.",
+        "logout_error": "Çıxış zamanı xəta baş verdi.",
+        "verification_link_invalid_or_expired": "Doğrulama linki etibarsızdır və ya vaxtı bitib.",
+        "user_not_found": "İstifadəçi tapılmadı.",
+        "account_verified": "Hesab doğrulanıb."
+    },
+    "home": {
+        "navbar": {
+            "logo": "Taskice",
+            "links": [
+                "Xüsusiyyətlər",
+                "Rəylər"
+            ],
+            "href": [
+                "features",
+                "testimonials"
+            ],
+            "signup": "Pulsuz Başla",
+            "signin": "Daxil ol",
+            "flag": "/flags/az.webp",
+            "flagAlt": "Azərbaycan bayrağı",
+            "languages": [
+                "en",
+                "az",
+                "tr"
+            ]
+        },
+        "hero": {
+            "slogan": "İşlərinə Sahib Ol, Arzularına Çat",
+            "description": "Qarışıqlığı uğura çevirən ən güclü məhsuldarlıq vasitəsi. Süni intellektlə işlərinizi daha ağıllı planlaşdırın, daha sürətli işləyin və iş axınınıza uyğunlaşan sistem ilə daha çox nail olun.",
+            "button": "Pulsuz Başla",
+            "webView": "Kompüter görünüşü",
+            "phoneView": "Telefon görünüşü",
+            "properties": [
+                {
+                    "title": "Ağıllı Kanban Lövhələri",
+                    "description": "Ağıllı avtomatlaşdırma ilə inqilabi sürükləyib burax iş idarəetməsi. Bütün iş axınınızı görüntüləyin, irəliləyişi canlı izləyin və öyrənən sistem ilə komanda məhsuldarlığınızı 300% artırın.",
+                    "vebImage": "/hero/kanban.webp",
+                    "phoneImage": "/hero/kanbanPhone.webp",
+                    "alt": "İnkişaf etmiş Kanban lövhə interfeysi",
+                    "icon": "BsFillKanbanFill"
+                },
+                {
+                    "title": "Süni İntellekt İş Planlaşdırıcısı",
+                    "description": "Mükəmməl günlük cədvəlləri avtomatik yaradan süni intellektlə məhsuldarlığın gələcəyini yaşayın. İş son tarixləri, şəxsi məqsədlər və fasilələri ən yaxşı performans saatlarınıza uyğun balanslaşdırın.",
+                    "vebImage": "/hero/task.webp",
+                    "phoneImage": "/hero/taskPhone.webp",
+                    "alt": "Süni intellektlə iş planlaşdırması",
+                    "icon": "BsFillKanbanFill"
+                },
+                {
+                    "title": "Komanda Əməkdaşlıq Mərkəzi",
+                    "description": "Komandanızı canlı layihə əməkdaşlığı, ani bildirişlər və güclü iş axını avtomatlaşdırması ilə birləşdirin. Kiçik startaplardan böyük şirkətlərə qədər - məhsuldarlığınızı hədsiz artırın.",
+                    "vebImage": "/hero/calendar.webp",
+                    "phoneImage": "/hero/calendarPhone.webp",
+                    "alt": "Komanda əməkdaşlıq paneli",
+                    "icon": "BsFillKanbanFill"
+                }
+            ]
+        },
+        "features": {
+            "title": "Məhsuldarlığınızı Dəyişdirən İnqilabi Xüsusiyyətlər",
+            "description": "Məqsədlərinizə Sahib Olmaq Üçün Lazım Olan Hər Şey - Hamısı Bir Yerdə Güclü Sistem",
+            "cart": [
+                {
+                    "icon": "kanban-square",
+                    "title": "İnkişaflı İş İdarəetməsi",
+                    "description": "Ağıllı iş təşkili ilə iş axınınıza sahib olun. Sürükləyib burax sadəliyi güclü avtomatlaşdırma ilə birləşir - prioritet sıralama, son tarix xəbərdarlıqları, irəliləyiş izləmə və hər son tarixi qabaqlayan xüsusi etiketlər."
+                },
+                {
+                    "icon": "brain-circuit",
+                    "title": "Süni İntellektlə Ağıllı Planlaşdırma",
+                    "description": "İnqilabi süni intellekt mükəmməl günlük cədvəlinizi avtomatik yaradır. İş tapşırıqları, şəxsi məqsədlər, görüşlər və fasilələr - hamısı ən yaxşı performans saatlarınızı artıran ağıllı vaxt bloklaşdırması ilə balanslaşdırılır."
+                },
+                {
+                    "icon": "trending-up",
+                    "title": "Məhsuldarlıq Analitika Paneli",
+                    "description": "Məlumatları uğura çevirin təfərrüatlı məhsuldarlıq görüşləri ilə. Günlük performans balları, həftəlik meyllər, nailiyyət seriyaları və davamlı inkişafı həvəsləndirən gözəl diaqramlarla şəxsi rekordları izləyin."
+                },
+                {
+                    "icon": "trophy",
+                    "title": "Nailiyyət və Mükafat Sistemi",
+                    "description": "Bal, səviyyə və rəqəmi sertifikatlarla uğurunuzu oyuna çevirin. Başlanğıcdan Məhsuldarlıq Ustasına qədər irəliləyin, tamamlanmış tapşırıqlar, davam edən seriyalar və əldə edilən məqsədlər üçün mükafatlar qazanın."
+                },
+                {
+                    "icon": "timer",
+                    "title": "Diqqət Taymer və Dərin İş",
+                    "description": "Fərdiləşdirilən Pomodoro taymerləri və diqqət sessiyaları ilə konsentrasiyanı artırın. Dərin iş statistikalarını izləyin, diqqəti yayındıranları azaldın və elmi sübut edilmiş vaxt idarəetmə üsulları ilə məhsuldarlığı artırın."
+                },
+                {
+                    "icon": "refresh-cw",
+                    "title": "Bütün Cihazlarda Sinxron",
+                    "description": "Bütün cihazlarda mükəmməl sinxronlaşdırma - telefon, tablet, kompüter, veb. Hər yerdə offline işləyin, avtomatik bulud yedəkləmə və ani yenilənmələr məhsuldarlığınızın heç vaxt dayanmamasını təmin edir."
+                },
+                {
+                    "icon": "target",
+                    "title": "Məqsəd və Layihə İzləmə",
+                    "description": "Böyük arzuları əldə edilə bilən mərhələlərə çevirin. Uzunmüddətli hədəflər qoyun, onları praktik addımlara bölün, irəliləyişi vizual izləyin və uğur yolundakı hər qələbəni qeyd edin."
+                },
+                {
+                    "icon": "book-open",
+                    "title": "Rəqəmi Jurnal və Qeydlər",
+                    "description": "İdeyalar, düşüncələr və görüşləri güclü qeyd alma sistemi ilə ələ keçirin. Zəngin mətn redaktoru, ağıllı etiketləmə, ani axtarış və şəxsi və peşəkar inkişafınızı qidalandıran təşkil edilmiş fikirlər."
+                },
+                {
+                    "icon": "repeat",
+                    "title": "Vərdiş İzləmə Sistemi",
+                    "description": "Seriya izləmə və avtomatik xatırlatmalarla həyat dəyişdirən vərdişlər qurun. Səhər rutin, idman vərdişləri, öyrənmə məqsədləri - günlük hərəkətləri zamanla artıran davamlı həyat tərzinə çevirin."
+                },
+                {
+                    "icon": "book",
+                    "title": "Oxu İrəliləyiş İzləyicisi",
+                    "description": "Ağıllı oxu idarəetməsi ilə öyrənməni sürətləndirin. Oxu siyahıları yarat, günlük səhifə məqsədləri qoy, kitab irəliləyişini izlə, rəylər yaz və biliyin genişləndirən fərdi tövsiyələr al."
+                },
+                {
+                    "icon": "dumbbell",
+                    "title": "Fitness və Məşq Planlaşdırıcısı",
+                    "description": "Hərtərəfli məşq planlaşdırması ilə fitness məqsədlərinə çat. Fərdi rutinlər, məşq kitabxanası, irəliləyiş izləmə, nailiyyət məqsədləri və sizi motivasiya və güclü saxlayan təfərrüatlı analitika."
+                },
+                {
+                    "icon": "wallet",
+                    "title": "Büdcə və Xərc İzləyicisi",
+                    "description": "Ağıllı büdcə idarəetməsi ilə maliyyənizə sahib olun. Gəlir və xərcləri kateqoriyaya görə izləyin, xərc nümunələrini vizuallaşdırın, maliyyə məqsədləri qoyun və pulunuzu yolunda saxlayan ağıllı xəbərdarlıqlar alın."
+                }
+            ],
+            "online": "Aktiv İstifadəçilər",
+            "connected": "İndi qoşuldu"
+        },
+        "testimonials": {
+            "title": "Məhsuldarlıq Çempionlarından Uğur Hekayələri",
+            "description": "Taskice ilə məhsuldarlıqlarını dəyişdirən və ən böyük məqsədlərinə çatan minlərlə insana qoşul",
+            "reviews": [
+                {
+                    "name": "Francesco D'Alessio",
+                    "position": "Qurucu @ ToolFinder",
+                    "text": "Taskice kəşf etdiyim ən az qiymətləndirilən məhsuldarlıq gücüdür. Ən yaxşı iş idarəetmə xüsusiyyətlərini planlaşdırmanı həqiqətən zövqlü edən intuitiv dizaynla birləşdirir. Tamamilə oyun dəyişdirici!",
+                    "image": "/testimonials/avatarmale.webp"
+                },
+                {
+                    "name": "Sean Oliver",
+                    "position": "Məhsuldarlıq Mütəxəssisi",
+                    "text": "Taskice-in məhsuldarlıq sahəsindəki innovasiyası məni heyran edir. Nəhayət, qabaqcadan düşünən və həqiqətən necə işlədiyimə uyğunlaşan günlük planlaşdırıcı. Buradakı potensial hədsizdir.",
+                    "image": "/testimonials/avatarmale.webp"
+                },
+                {
+                    "name": "Mathias Rhein",
+                    "position": "Alim və Təlimçi",
+                    "text": "Taskice iş idarəetmə, təqvim inteqrasiyası və layihə sənədləşdirməsini bir mükəmməl interfeysdə birləşdirir. Panel mənə həftəlik planlaşdırma və uzunmüddətli məqsədlərim üzərində tam nəzarət verir.",
+                    "image": "/testimonials/avatarmale.webp"
+                },
+                {
+                    "name": "Sarah Chen",
+                    "position": "Məhsul Meneceri @ TechCorp",
+                    "text": "Taskice bütün komandamızın layihə idarəetmə iş axınını inqilab etdi. Əməkdaşlıq xüsusiyyətləri inanılmaz güclüdür və təmiz interfeys hər kəsi ən vacib işlərə diqqətli saxlayır.",
+                    "image": "/testimonials/avatarfemale.webp"
+                },
+                {
+                    "name": "Marcus Johnson",
+                    "position": "Freelance Dizayner",
+                    "text": "Çoxlu müştəri layihələrini idarə etmək əvvəllər çox çətin idi. Taskice-in iş axını sistemi məni təşkilli, diqqətli və gəlirli saxlayır. Bu yaradıcı peşəkarların gizli silahıdır.",
+                    "image": "/testimonials/avatarmale.webp"
+                },
+                {
+                    "name": "Elena Rodriguez",
+                    "position": "Startup Qurucusu",
+                    "text": "Startup idarə etmək günlük yüzlərlə prioriteti balanslaşdırmaq deməkdir. Taskice biznesin həqiqətən böyüməsinə kömək edən yüksək təsirli fəaliyyətlərə diqqətlənməyimə kömək edir. Şəxsi məhsuldarlıq məşqçisi kimi.",
+                    "image": "/testimonials/avatarfemale.webp"
+                },
+                {
+                    "name": "David Kim",
+                    "position": "Proqram Mühəndisi",
+                    "text": "Onlarla məhsuldarlıq proqramını sınaqdan keçirdikdən sonra, Taskice-in tapşırıq vizuallaşdırması və vaxt idarəetməsi yanaşması tamamilə fərqlənir. Mürəkkəb layihə planlaşdırmasını həqiqətən sadə və zövqlü edir.",
+                    "image": "/testimonials/avatarmale.webp"
+                },
+                {
+                    "name": "Sophie Williams",
+                    "position": "Marketinq Direktoru",
+                    "text": "Taskice-in analitikası mənə məhsuldarlıq nümunələri və komanda performansı haqqında güclü görüşlər verir. Kampaniyaları optimallaşdıra, ROI izləyə və nəticələri artıran məlumat əsaslı qərarlar verə bilirəm.",
+                    "image": "/testimonials/avatarfemale.webp"
+                },
+                {
+                    "name": "Alexander Petrov",
+                    "position": "İdarəetmə Məsləhətçisi",
+                    "text": "Müştəri layihələri dəqiqlik və mükəmməl icra tələb edir. Taskice-in avtomatlaşdırma xüsusiyyətləri və layihə şablonları mənə həftədə 10+ saat qənaət etdirir və hər dəfə müstəsna nəticələr təqdim edirəm.",
+                    "image": "/testimonials/avatarmale.webp"
+                },
+                {
+                    "name": "Maya Patel",
+                    "position": "UX Tədqiqatçısı",
+                    "text": "Taskice-in istifadəçi təcrübəsi dizaynı fenomenaldır. Yeni başlayanlar üçün intuitiv, amma mənim kimi güclü istifadəçilər üçün kifayət qədər mürəkkəb. Hər qarşılıqlı əlaqə düşünülmüş hiss olunur.",
+                    "image": "/testimonials/avatarfemale.webp"
+                },
+                {
+                    "name": "James Thompson",
+                    "position": "Satış Meneceri",
+                    "text": "Taskice-in CRM inteqrasiyası satış prosesimi tamamilə dəyişdi. Müştəri izləmə, avtomatik izləmə və hədəf idarəetməsi - daha az streslə daim kvotaları keçirəm.",
+                    "image": "/testimonials/avatarmale.webp"
+                },
+                {
+                    "name": "Lucia Fernandez",
+                    "position": "Məzmun Yaradıcısı",
+                    "text": "Çoxlu platformlarda məzmun təqvimlərini idarə etmək Taskice-dən əvvəl xaos idi. Zaman xətti görünüşü və avtomatik planlaşdırma xüsusiyyətləri məzmun peşəkarları üçün tamamilə parlaq.",
+                    "image": "/testimonials/avatarfemale.webp"
+                },
+                {
+                    "name": "Robert Anderson",
+                    "position": "Əməliyyat Direktoru",
+                    "text": "Taskice böyüyən komandamızla mükəmməl ölçüləndı. İcazə nəzarəti və əməkdaşlıq alətləri şirkət səviyyəli, amma tətbiq etmək və günlük istifadə etmək təəccüblü dərəcədə asandır.",
+                    "image": "/testimonials/avatarmale.webp"
+                },
+                {
+                    "name": "Amelia Foster",
+                    "position": "Uzaqdan Komanda Rəhbəri",
+                    "text": "Paylanmış komandaları idarə etmək müstəsna koordinasiya alətləri tələb edir. Taskice-in canlı əməkdaşlıq və irəliləyiş izləməsi hər kəsi yerindən asılı olmayaraq uyğunlaşdırılmış və məhsuldar saxlayır.",
+                    "image": "/testimonials/avatarfemale.webp"
+                },
+                {
+                    "name": "Nathan Brooks",
+                    "position": "Rəqəmsal Strategist",
+                    "text": "Taskice-in mobil proqramı masaüstü versiyası qədər güclüdür. Mürəkkəb kampaniyaları idarə edəm, ölçüləri izləyəm və iş səfərində olarkən komandalarla mükəmməl koordinasiya edəm.",
+                    "image": "/testimonials/avatarmale.webp"
+                },
+                {
+                    "name": "Isabella Turner",
+                    "position": "Layihə Koordinatoru",
+                    "text": "Mürəkkəb layihə idarəetməsi Taskice-in Gantt diaqramları və asılılıq izləməsi ilə sadə oldu. Son tarihlər artıq stresli deyil - daim vurduğumuz əldə edilə bilən məqsədlərdir.",
+                    "image": "/testimonials/avatarfemale.webp"
+                },
+                {
+                    "name": "Michael O'Connor",
+                    "position": "Biznes Analitik",
+                    "text": "Taskice-in hesabat xüsusiyyətləri komanda performansı və layihə səmərəliliyi haqqında tətbiq edilə bilən görüşlər təqdim edir. Həqiqətən əsas xətt nəticələrini yaxşılaşdıran məlumat əsaslı məhsuldarlıq idarəetməsi.",
+                    "image": "/testimonials/avatarmale.webp"
+                },
+                {
+                    "name": "Zara Ahmed",
+                    "position": "E-ticarət Meneceri",
+                    "text": "Ehtiyatları, sifarişləri və marketinq kampaniyalarını eyni vaxtda idarə etmək inanılmaz mürəkkəbdir. Taskice-in fərdi iş axınları bütün əməliyyatımızı sadələşdirdi və konversiya dərəcələrimizi artırdı.",
+                    "image": "/testimonials/avatarfemale.webp"
+                }
+            ],
+            "button": "Uğur Hekayələrini Oxu",
+            "showing": "Göstərilir",
+            "review": "rəy"
+        },
+        "subscribe": {
+            "title": "Məhsuldarlıq İnqilabına Qoşul",
+            "description": "Xüsusi məhsuldarlıq məsləhətləri, xüsusiyyət yenilənmələri və uğur strategiyalarını birbaşa email qutunuza alın. Artıq ictimaiyyətimizdə olan minlərlə yüksək nailiyyət sahibinə qoşulun.",
+            "emailPlaceholder": "Email ünvanınızı daxil edin",
+            "button": "Pulsuz İctimaiyyətə Qoşul",
+            "span": "Xüsusi məsləhətlər, spam yoxdur, söz veririk"
+        },
+        "footer": {
+            "name": "Taskice",
+            "description": "İşlərinə sahib ol, arzularına çat. İddialı peşəkarlar, yaradıcı komandalar və həqiqi potensialını açmağa hazır hər kəs üçün dizayn edilmiş son məhsuldarlıq platforması.",
+            "socials": [
+                {
+                    "icon": "BsTwitter",
+                    "href": "https://twitter.com/taskiceapp",
+                    "alt": "Twitter ikonu"
+                },
+                {
+                    "icon": "BsGithub",
+                    "href": "#",
+                    "alt": "Github ikonu"
+                },
+                {
+                    "icon": "BsLinkedin",
+                    "href": "#",
+                    "alt": "LinkedIn ikonu"
+                },
+                {
+                    "icon": "BsInstagram",
+                    "href": "#",
+                    "alt": "Instagram ikonu"
+                }
+            ],
+            "col": [
+                {
+                    "title": "Məhsul",
+                    "links": [
+                        {
+                            "name": "Xüsusiyyətlər",
+                            "href": "#",
+                            "icon": "MdBusinessCenter"
+                        },
+                        {
+                            "name": "Təhlükəsizlik",
+                            "href": "#",
+                            "icon": "MdSecurity"
+                        },
+                        {
+                            "name": "İnteqrasiyalar",
+                            "href": "#",
+                            "icon": "MdIntegrationInstructions"
+                        },
+                        {
+                            "name": "Qiymətlər",
+                            "href": "#",
+                            "icon": "MdAttachMoney"
+                        }
+                    ]
+                },
+                {
+                    "title": "Platformalar",
+                    "links": [
+                        {
+                            "name": "Veb Proqram",
+                            "href": "#",
+                            "icon": "MdWeb"
+                        },
+                        {
+                            "name": "iOS Proqram",
+                            "href": "#",
+                            "icon": "MdPhoneIphone"
+                        },
+                        {
+                            "name": "Android Proqram",
+                            "href": "#",
+                            "icon": "MdAndroid"
+                        },
+                        {
+                            "name": "Masaüstü Proqram",
+                            "href": "#",
+                            "icon": "MdComputer"
+                        }
+                    ]
+                },
+                {
+                    "title": "Dəstək",
+                    "links": [
+                        {
+                            "name": "Kömək Mərkəzi",
+                            "href": "#",
+                            "icon": "MdHelp"
+                        },
+                        {
+                            "name": "Dəstəklə Əlaqə",
+                            "href": "#",
+                            "icon": "MdContactSupport"
+                        },
+                        {
+                            "name": "Məxfilik Siyasəti",
+                            "href": "#",
+                            "icon": "MdPrivacyTip"
+                        },
+                        {
+                            "name": "İstifadə Şərtləri",
+                            "href": "#",
+                            "icon": "MdGavel"
+                        }
+                    ]
+                },
+                {
+                    "title": "Əlaqə",
+                    "links": [
+                        {
+                            "name": "Email Dəstəyi",
+                            "href": "mailto:support@taskice.com",
+                            "icon": "MdEmail"
+                        }
+                    ]
+                }
+            ],
+            "rights": "Taskice. Bütün hüquqlar qorunur.",
+            "madeTitle": "Taskice Komandası tərəfindən dəqiqliklə hazırlanmışdır"
+        }
+    },
+    "auth": {
+        "register": [
+            {
+                "id": "full_name",
+                "type": "text",
+                "placeholder": "Ad və soyadınızı daxil edin.",
+                "text": "Ad və soyad",
+                "name": "full_name",
+                "error": "Ad və Soyad ən az 5 hərf olmalıdır."
+            },
+            {
+                "id": "email",
+                "type": "email",
+                "placeholder": "Mail ünvanınızı daxil edin.",
+                "text": "Email",
+                "name": "email",
+                "error": "Keçərli bir e-poçt ünvanı daxil edin."
+            },
+            {
+                "id": "password",
+                "type": "password",
+                "placeholder": "Şifrə daxil edin.",
+                "text": "Şifrə",
+                "name": "password",
+                "error": "Şifrə ən az 8 simvol olmalıdır."
+            },
+            {
+                "id": "confirm_password",
+                "type": "password",
+                "placeholder": "Şifrəni təkrar daxil edin.",
+                "text": "Təkrar şifrə",
+                "name": "confirm_password",
+                "error": "Şifrələr eyni deyil."
+            }
+        ],
+        "login": [
+            {
+                "id": "email",
+                "type": "email",
+                "placeholder": "Mail ünvanınızı daxil edin.",
+                "text": "Email",
+                "name": "email",
+                "error": "Keçərli bir e-poçt ünvanı daxil edin."
+            },
+            {
+                "id": "password",
+                "type": "password",
+                "placeholder": "Şifrə daxil edin.",
+                "text": "Şifrə",
+                "name": "password",
+                "error": "Şifrə ən az 8 simvol olmalıdır."
+            }
+        ],
+        "registerButton": "Qeydiyyatdan keç",
+        "loginButton": "Daxil ol",
+        "forgotButton": "Email göndər",
+        "registerWithEmail": "Email ilə qeydiyyat",
+        "or": "Və ya",
+        "dontaccount": "Hesabınız yoxdur?",
+        "forgot": [
+            {
+                "id": "email",
+                "type": "email",
+                "placeholder": "Mail ünvanınızı daxil edin.",
+                "text": "Email",
+                "name": "email",
+                "error": "Keçərli bir e-poçt ünvanı daxil edin."
+            }
+        ],
+        "recoverTitle": "E-mail göndərildi!",
+        "recoverDescription": "Şifrə sıfırlama bağlantısı e-mail ünvanınıza göndərildi. E-mail qutunuzu və spam qovluğunu yoxlayın.",
+        "recover": [
+            {
+                "check": "E-mail qutunuzu yoxlayın"
+            },
+            {
+                "check": "Spam/Junk qovluğunu da yoxlayın"
+            },
+            {
+                "check": "Bağlantıya toxunaraq şifrənizi sıfırlayın"
+            }
+        ],
+        "backToLoginPage": "Giriş səhifəsinə qayıt",
+        "resetPassword": [
+            {
+                "id": "password",
+                "type": "password",
+                "placeholder": "Şifrə daxil edin.",
+                "text": "Şifrə",
+                "name": "password",
+                "error": "Şifrə ən az 8 simvol olmalıdır."
+            },
+            {
+                "id": "confirm_password",
+                "type": "password",
+                "placeholder": "Şifrəni təkrar daxil edin.",
+                "text": "Təkrar şifrə",
+                "name": "confirm_password",
+                "error": "Şifrələr eyni deyil."
+            }
+        ]
+    }
+}

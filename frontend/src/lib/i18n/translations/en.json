@@ -1,0 +1,500 @@
+{
+    "meta": {
+        "title": "Taskice - Ultimate Task Management & Productivity App | Free Project Planner",
+        "description": "Transform your productivity with Taskice - the most powerful task management app. Free project planning, team collaboration, Kanban boards, time tracking & AI-powered daily scheduling.",
+        "keywords": "task, todo, productivity, planner, project management, kanban, collaboration, team tasks",
+        "ogImageAlt": "Taskice - Task & Project Management App",
+        "category": "Productivity"
+    },
+    "error": {
+        "full_name_min_length": "Full name must be at least 5 characters long.",
+        "invalid_email_format": "Please enter a valid email format.",
+        "password_min_length": "Password must be at least 8 characters long.",
+        "confirm_password_min_length": "Confirm password must be at least 8 characters long.",
+        "passwords_do_not_match": "Passwords do not match!",
+        "google_id_token_required": "Google ID Token must be provided.",
+        "google_id_token_cannot_be_empty": "Google ID Token cannot be empty.",
+        "login_successful": "Login successful!",
+        "refresh_token_not_provided": "Refresh token not provided.",
+        "token_refreshed_successfully": "Token refreshed successfully.",
+        "logged_out_successfully": "Logged out successfully.",
+        "email_verified": "Email verified.",
+        "email_sent": "Email sent.",
+        "password_email_sent": "Password email sent.",
+        "password_changed_successfully": "Password changed successfully.",
+        "token_expired_please_relogin": "Token expired. Please log in again.",
+        "server_error": "Something went wrong on the server.",
+        "email_already_registered": "This email is already registered.",
+        "invalid_email_or_password": "Email or password is incorrect.",
+        "access_denied_invalid_refresh_token": "Access denied: invalid refresh token!",
+        "access_denied_refresh_token_expired": "Access denied: Refresh token expired.",
+        "logout_error": "An error occurred during logout.",
+        "verification_link_invalid_or_expired": "Verification link is invalid or expired.",
+        "user_not_found": "User not found.",
+        "account_verified": "Account verified."
+    },
+    "home": {
+        "navbar": {
+            "logo": "Taskice",
+            "links": [
+                "Features",
+                "Reviews"
+            ],
+            "href": [
+                "features",
+                "testimonials"
+            ],
+            "signup": "Start Free Today",
+            "signin": "Sign In",
+            "flag": "/flags/us.webp",
+            "flagAlt": "English flag",
+            "languages": [
+                "en",
+                "az",
+                "tr"
+            ]
+        },
+        "hero": {
+            "slogan": "Master Your Tasks, Achieve Your Dreams",
+            "description": "The ultimate productivity powerhouse that transforms chaos into success. Plan smarter, work faster, and achieve more with AI-powered task management that adapts to your workflow.",
+            "button": "Get Started Free",
+            "webView": "Desktop view",
+            "phoneView": "Mobile view",
+            "properties": [
+                {
+                    "title": "Smart Kanban Boards",
+                    "description": "Revolutionary drag-and-drop task management with intelligent automation. Visualize your entire workflow, track progress in real-time, and boost team productivity by 300% with our advanced Kanban system that learns from your habits.",
+                    "vebImage": "/hero/kanban.webp",
+                    "phoneImage": "/hero/kanbanPhone.webp",
+                    "alt": "Advanced Kanban board interface",
+                    "icon": "BsFillKanbanFill"
+                },
+                {
+                    "title": "AI Task Scheduler",
+                    "description": "Experience the future of productivity with AI that creates perfect daily schedules automatically. Balance work deadlines, personal goals, and break times with machine learning that adapts to your peak performance hours.",
+                    "vebImage": "/hero/task.webp",
+                    "phoneImage": "/hero/taskPhone.webp",
+                    "alt": "AI-powered task scheduling",
+                    "icon": "BsFillKanbanFill"
+                },
+                {
+                    "title": "Team Collaboration Hub",
+                    "description": "Unite your team with real-time project collaboration, instant notifications, and powerful workflow automation. From small startups to enterprise teams - scale your productivity without limits.",
+                    "vebImage": "/hero/calendar.webp",
+                    "phoneImage": "/hero/calendarPhone.webp",
+                    "alt": "Team collaboration dashboard",
+                    "icon": "BsFillKanbanFill"
+                }
+            ]
+        },
+        "features": {
+            "title": "Revolutionary Features That Transform Your Productivity",
+            "description": "Everything You Need to Dominate Your Goals - All-in-One Productivity Powerhouse",
+            "cart": [
+                {
+                    "icon": "kanban-square",
+                    "title": "Advanced Task Management",
+                    "description": "Master your workflow with intelligent task organization. Drag & drop simplicity meets powerful automation - priority sorting, deadline alerts, progress tracking, and custom labels that keep you ahead of every deadline."
+                },
+                {
+                    "icon": "brain-circuit",
+                    "title": "AI-Powered Smart Planning",
+                    "description": "Revolutionary AI creates your perfect daily schedule automatically. Work tasks, personal goals, meetings, and break times - all balanced with intelligent time-blocking that maximizes your peak performance hours."
+                },
+                {
+                    "icon": "trending-up",
+                    "title": "Productivity Analytics Dashboard",
+                    "description": "Transform data into success with detailed productivity insights. Track daily performance scores, weekly trends, achievement streaks, and personal records with beautiful charts that motivate continuous improvement."
+                },
+                {
+                    "icon": "trophy",
+                    "title": "Achievement & Rewards System",
+                    "description": "Gamify your success with points, levels, and digital certificates. Progress from Novice to Productivity Master while earning rewards for completed tasks, maintained streaks, and achieved milestones."
+                },
+                {
+                    "icon": "timer",
+                    "title": "Focus Timer & Deep Work",
+                    "description": "Maximize concentration with customizable Pomodoro timers and focus sessions. Track deep work statistics, minimize distractions, and boost productivity with scientifically-proven time management techniques."
+                },
+                {
+                    "icon": "refresh-cw",
+                    "title": "Cross-Platform Sync",
+                    "description": "Seamless synchronization across all devices - phone, tablet, desktop, web. Work offline anywhere, automatic cloud backup, and instant updates ensure your productivity never stops, wherever you are."
+                },
+                {
+                    "icon": "target",
+                    "title": "Goal & Project Tracking",
+                    "description": "Transform big dreams into achievable milestones. Set long-term objectives, break them into actionable steps, track progress visually, and celebrate every victory on your journey to success."
+                },
+                {
+                    "icon": "book-open",
+                    "title": "Digital Journal & Notes",
+                    "description": "Capture ideas, reflections, and insights with a powerful note-taking system. Rich text editing, smart tagging, instant search, and organized thoughts that fuel your personal and professional growth."
+                },
+                {
+                    "icon": "repeat",
+                    "title": "Habit Tracking System",
+                    "description": "Build life-changing habits with streak tracking and automated reminders. Morning routines, exercise habits, learning goals - transform daily actions into lasting lifestyle improvements that compound over time."
+                },
+                {
+                    "icon": "book",
+                    "title": "Reading Progress Tracker",
+                    "description": "Accelerate your learning with intelligent reading management. Create reading lists, set daily page goals, track book progress, write reviews, and get personalized recommendations that expand your knowledge."
+                },
+                {
+                    "icon": "dumbbell",
+                    "title": "Fitness & Workout Planner",
+                    "description": "Achieve your fitness goals with comprehensive workout planning. Custom routines, exercise library, progress tracking, achievement milestones, and detailed analytics that keep you motivated and strong."
+                },
+                {
+                    "icon": "wallet",
+                    "title": "Budget & Expense Tracker",
+                    "description": "Master your finances with intelligent budget management. Track income and expenses by category, visualize spending patterns, set financial goals, and receive smart alerts that keep your money on track."
+                }
+            ],
+            "online": "Active Users",
+            "connected": "Just joined"
+        },
+        "testimonials": {
+            "title": "Success Stories from Productivity Champions",
+            "description": "Join thousands who transformed their productivity and achieved their biggest goals with Taskice",
+            "reviews": [
+                {
+                    "name": "Francesco D'Alessio",
+                    "position": "Founder @ ToolFinder",
+                    "text": "Taskice is the most underrated productivity powerhouse I've discovered. It combines the best task management features with intuitive design that actually makes planning enjoyable. Absolute game changer!",
+                    "image": "/testimonials/avatarmale.webp"
+                },
+                {
+                    "name": "Sean Oliver",
+                    "position": "Productivity Expert",
+                    "text": "I'm blown away by Taskice's innovation in the productivity space. Finally, a daily planner that thinks ahead and adapts to how I actually work. The potential here is unlimited.",
+                    "image": "/testimonials/avatarmale.webp"
+                },
+                {
+                    "name": "Mathias Rhein",
+                    "position": "Scientist & Educator",
+                    "text": "Taskice perfectly combines task management, calendar integration, and project documentation in one seamless interface. The dashboard gives me complete control over my weekly planning and long-term goals.",
+                    "image": "/testimonials/avatarmale.webp"
+                },
+                {
+                    "name": "Sarah Chen",
+                    "position": "Product Manager @ TechCorp",
+                    "text": "Taskice revolutionized our entire team's project management workflow. The collaboration features are incredibly powerful, and the clean interface keeps everyone focused on what matters most.",
+                    "image": "/testimonials/avatarfemale.webp"
+                },
+                {
+                    "name": "Marcus Johnson",
+                    "position": "Freelance Designer",
+                    "text": "Managing multiple client projects used to be overwhelming. Taskice's workflow system keeps me organized, focused, and profitable. It's the creative professional's secret weapon.",
+                    "image": "/testimonials/avatarmale.webp"
+                },
+                {
+                    "name": "Elena Rodriguez",
+                    "position": "Startup Founder",
+                    "text": "Running a startup means juggling hundreds of priorities daily. Taskice helps me focus on high-impact activities that actually grow the business. It's like having a personal productivity coach.",
+                    "image": "/testimonials/avatarfemale.webp"
+                },
+                {
+                    "name": "David Kim",
+                    "position": "Software Engineer",
+                    "text": "After testing dozens of productivity apps, Taskice's approach to task visualization and time management stands out completely. It actually makes complex project planning feel simple and enjoyable.",
+                    "image": "/testimonials/avatarmale.webp"
+                },
+                {
+                    "name": "Sophie Williams",
+                    "position": "Marketing Director",
+                    "text": "Taskice's analytics give me powerful insights into productivity patterns and team performance. I can optimize campaigns, track ROI, and make data-driven decisions that boost results.",
+                    "image": "/testimonials/avatarfemale.webp"
+                },
+                {
+                    "name": "Alexander Petrov",
+                    "position": "Management Consultant",
+                    "text": "Client projects demand precision and flawless execution. Taskice's automation features and project templates save me 10+ hours weekly while delivering exceptional results every time.",
+                    "image": "/testimonials/avatarmale.webp"
+                },
+                {
+                    "name": "Maya Patel",
+                    "position": "UX Researcher",
+                    "text": "The user experience design of Taskice is phenomenal. It's intuitive for beginners but sophisticated enough for power users like me. Every interaction feels thoughtfully designed.",
+                    "image": "/testimonials/avatarfemale.webp"
+                },
+                {
+                    "name": "James Thompson",
+                    "position": "Sales Manager",
+                    "text": "Taskice's CRM integration transformed my sales process completely. Lead tracking, follow-up automation, and target management - I'm consistently exceeding quotas with less stress.",
+                    "image": "/testimonials/avatarmale.webp"
+                },
+                {
+                    "name": "Lucia Fernandez",
+                    "position": "Content Creator",
+                    "text": "Managing content calendars across multiple platforms was chaos before Taskice. The timeline view and automated scheduling features are absolutely brilliant for content professionals.",
+                    "image": "/testimonials/avatarfemale.webp"
+                },
+                {
+                    "name": "Robert Anderson",
+                    "position": "Operations Director",
+                    "text": "Taskice scales perfectly with our growing team. The permission controls and collaboration tools are enterprise-grade but surprisingly easy to implement and use daily.",
+                    "image": "/testimonials/avatarmale.webp"
+                },
+                {
+                    "name": "Amelia Foster",
+                    "position": "Remote Team Lead",
+                    "text": "Leading distributed teams requires exceptional coordination tools. Taskice's real-time collaboration and progress tracking keep everyone aligned and productive regardless of location.",
+                    "image": "/testimonials/avatarfemale.webp"
+                },
+                {
+                    "name": "Nathan Brooks",
+                    "position": "Digital Strategist",
+                    "text": "Taskice's mobile app is as powerful as the desktop version. I manage complex campaigns, track metrics, and coordinate with teams seamlessly while traveling for business.",
+                    "image": "/testimonials/avatarmale.webp"
+                },
+                {
+                    "name": "Isabella Turner",
+                    "position": "Project Coordinator",
+                    "text": "Complex project management became simple with Taskice's Gantt charts and dependency tracking. Deadlines are no longer stressful - they're achievable milestones we consistently hit.",
+                    "image": "/testimonials/avatarfemale.webp"
+                },
+                {
+                    "name": "Michael O'Connor",
+                    "position": "Business Analyst",
+                    "text": "Taskice's reporting features provide actionable insights into team performance and project efficiency. Data-driven productivity management that actually improves bottom-line results.",
+                    "image": "/testimonials/avatarmale.webp"
+                },
+                {
+                    "name": "Zara Ahmed",
+                    "position": "E-commerce Manager",
+                    "text": "Managing inventory, orders, and marketing campaigns simultaneously is incredibly complex. Taskice's custom workflows streamlined our entire operation and boosted our conversion rates.",
+                    "image": "/testimonials/avatarfemale.webp"
+                }
+            ],
+            "button": "Read Success Stories",
+            "showing": "Showing",
+            "review": "testimonials"
+        },
+        "subscribe": {
+            "title": "Join the Productivity Revolution",
+            "description": "Get exclusive productivity tips, feature updates, and success strategies delivered straight to your inbox. Join thousands of high-achievers already in our community.",
+            "emailPlaceholder": "Enter your email address",
+            "button": "Join Free Community",
+            "span": "Exclusive tips, zero spam promise"
+        },
+        "footer": {
+            "name": "Taskice",
+            "description": "Master your tasks, achieve your dreams. The ultimate productivity platform designed for ambitious professionals, creative teams, and anyone ready to unlock their true potential.",
+            "socials": [
+                {
+                    "icon": "BsTwitter",
+                    "href": "https://twitter.com/taskiceapp",
+                    "alt": "Twitter icon"
+                },
+                {
+                    "icon": "BsGithub",
+                    "href": "#",
+                    "alt": "Github icon"
+                },
+                {
+                    "icon": "BsLinkedin",
+                    "href": "#",
+                    "alt": "LinkedIn icon"
+                },
+                {
+                    "icon": "BsInstagram",
+                    "href": "#",
+                    "alt": "Instagram icon"
+                }
+            ],
+            "col": [
+                {
+                    "title": "Product",
+                    "links": [
+                        {
+                            "name": "Features",
+                            "href": "#",
+                            "icon": "MdBusinessCenter"
+                        },
+                        {
+                            "name": "Security",
+                            "href": "#",
+                            "icon": "MdSecurity"
+                        },
+                        {
+                            "name": "Integrations",
+                            "href": "#",
+                            "icon": "MdIntegrationInstructions"
+                        },
+                        {
+                            "name": "Pricing",
+                            "href": "#",
+                            "icon": "MdAttachMoney"
+                        }
+                    ]
+                },
+                {
+                    "title": "Platforms",
+                    "links": [
+                        {
+                            "name": "Web App",
+                            "href": "#",
+                            "icon": "MdWeb"
+                        },
+                        {
+                            "name": "iOS App",
+                            "href": "#",
+                            "icon": "MdPhoneIphone"
+                        },
+                        {
+                            "name": "Android App",
+                            "href": "#",
+                            "icon": "MdAndroid"
+                        },
+                        {
+                            "name": "Desktop App",
+                            "href": "#",
+                            "icon": "MdComputer"
+                        }
+                    ]
+                },
+                {
+                    "title": "Support",
+                    "links": [
+                        {
+                            "name": "Help Center",
+                            "href": "#",
+                            "icon": "MdHelp"
+                        },
+                        {
+                            "name": "Contact Support",
+                            "href": "#",
+                            "icon": "MdContactSupport"
+                        },
+                        {
+                            "name": "Privacy Policy",
+                            "href": "#",
+                            "icon": "MdPrivacyTip"
+                        },
+                        {
+                            "name": "Terms of Service",
+                            "href": "#",
+                            "icon": "MdGavel"
+                        }
+                    ]
+                },
+                {
+                    "title": "Contact",
+                    "links": [
+                        {
+                            "name": "Email Support",
+                            "href": "mailto:support@taskice.com",
+                            "icon": "MdEmail"
+                        }
+                    ]
+                }
+            ],
+            "rights": "Taskice. All rights reserved.",
+            "madeTitle": "Crafted with precision by the Taskice Team"
+        }
+    },
+    "auth": {
+        "register": [
+            {
+                "id": "full_name",
+                "type": "text",
+                "placeholder": "Enter your first and last name.",
+                "text": "Full name",
+                "name": "full_name",
+                "error": "Full name must be at least 5 characters."
+            },
+            {
+                "id": "email",
+                "type": "email",
+                "placeholder": "Enter your email address.",
+                "text": "Email",
+                "name": "email",
+                "error": "Please enter a valid email address."
+            },
+            {
+                "id": "password",
+                "type": "password",
+                "placeholder": "Enter password.",
+                "text": "Password",
+                "name": "password",
+                "error": "Password must be at least 8 characters."
+            },
+            {
+                "id": "confirm_password",
+                "type": "password",
+                "placeholder": "Please re-enter the password.",
+                "text": "Confirm password",
+                "name": "confirm_password",
+                "error": "Passwords do not match."
+            }
+        ],
+        "login": [
+            {
+                "id": "email",
+                "type": "email",
+                "placeholder": "Enter your email address.",
+                "text": "Email",
+                "name": "email",
+                "error": "Please enter a valid email address."
+            },
+            {
+                "id": "password",
+                "type": "password",
+                "placeholder": "Enter password.",
+                "text": "Password",
+                "name": "password",
+                "error": "Password must be at least 8 characters."
+            }
+        ],
+        "registerButton": "Sign up",
+        "loginButton": "Sign in",
+        "registerWithEmail": "Register with email",
+        "forgotButton": "Send email",
+        "or": "Or",
+        "dontaccount": "Don't have an account?",
+        "forgot": [
+            {
+                "id": "email",
+                "type": "email",
+                "placeholder": "Enter your email address.",
+                "text": "Email",
+                "name": "email",
+                "error": "Please enter a valid email address."
+            }
+        ],
+        "recoverTitle": "Email sent!",
+        "recoverDescription": "A password reset link has been sent to your email address. Please check your inbox and spam folder.",
+        "recover": [
+            {
+                "check": "Check your email inbox"
+            },
+            {
+                "check": "Also check your Spam/Junk folder"
+            },
+            {
+                "check": "Click the link to reset your password"
+            }
+        ],
+        "backToLoginPage": "Back to login page",
+        "resetPassword": [
+            {
+                "id": "password",
+                "type": "password",
+                "placeholder": "Enter password.",
+                "text": "Password",
+                "name": "password",
+                "error": "Password must be at least 8 characters."
+            },
+            {
+                "id": "confirm_password",
+                "type": "password",
+                "placeholder": "Please re-enter the password.",
+                "text": "Confirm password",
+                "name": "confirm_password",
+                "error": "Passwords do not match."
+            }
+        ]
+    }
+}

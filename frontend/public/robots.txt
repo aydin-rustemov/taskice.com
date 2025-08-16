@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://taskice.com
+
+# Sitemaps
+Sitemap: https://taskice.com/sitemap.xml

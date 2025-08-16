@@ -1,0 +1,384 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Looking for ways to speed up your queries, or scale easily with your serverless or edge functions?
+// Try Prisma Accelerate: https://pris.ly/cli/accelerate-init
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+// Mövcud İstifadəçi Modeli
+model User {
+  id            String         @id @default(uuid())
+  fullName      String
+  email         String         @unique
+  password      String?
+  role          Role           @default(user)
+  emailVerified Boolean        @default(false)
+  profileImage  String?
+  googleId      String?        @unique
+
+  refreshTokens RefreshToken[]
+  actionTokens  ActionToken[]
+
+  // Taskİce əlavələri
+  assignedTasks Task[]          @relation("AssignedTo") // Təyin olunduğu tapşırıqlar
+  reportedTasks Task[]          @relation("ReportedBy")  // Yaratdığı tapşırıqlar
+  comments      Comment[]
+  customFieldValues CustomFieldValue[] // İnsan tipli custom field dəyərləri
+  teams         TeamMembership[] // Komanda üzvlüyü üçün
+  projectMemberships ProjectMembership[] // Layihə üzvlüyü üçün
+
+  // Əlavə olunanlar (Xətaların düzəldilməsi üçün)
+  ledProjects   Project[]      @relation("ProjectLead") // Rəhbəri olduğu layihələr
+  uploadedAttachments Attachment[] @relation("UploadedBy") // Yüklədiyi fayl əlavələri
+
+
+  createdAt     DateTime       @default(now())
+  updatedAt     DateTime       @updatedAt
+}
+
+model ActionToken {
+  id        String    @id @default(uuid())
+  token     String    @unique
+  type      TokenType
+  expiresAt DateTime
+
+  userId    String
+  user      User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  createdAt DateTime  @default(now())
+}
+
+enum TokenType {
+  EMAIL_VERIFICATION
+  PASSWORD_RESET
+}
+
+model RefreshToken {
+  id        String   @id @default(uuid())
+  token     String   @unique
+  expiresAt DateTime
+
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  ipAddress String?
+  userAgent String?
+  createdAt DateTime @default(now())
+}
+
+enum Role {
+  user
+  admin
+}
+
+//--
+
+//## Taskİce Core Models (Əsas Modellər)
+
+// Layihə Modeli - Hər bir layihəni təmsil edir
+model Project {
+  id          String   @id @default(uuid())
+  name        String
+  key         String   @unique // Layihə açarı, PROJ-1 kimi
+  description String?
+  leadId      String   // Layihə rəhbəri (User ID)
+  lead        User     @relation("ProjectLead", fields: [leadId], references: [id])
+
+  tasks             Task[]             // Bu layihəyə aid tapşırıqlar
+  customFields      CustomField[]      // Bu layihəyə aid xüsusi sütunlar
+  projectMemberships ProjectMembership[] // Layihənin üzvləri
+
+  // Əlavə olunan (Xətanın düzəldilməsi üçün)
+  sprints           Sprint[]           @relation("ProjectSprints") // Bu layihəyə aid sprintlər
+
+
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+// Layihə Üzvlüyü - Kim hansı layihədədir
+model ProjectMembership {
+  id        String   @id @default(uuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id])
+  projectId String
+  project   Project  @relation(fields: [projectId], references: [id])
+  role      String?  @default("member") // Layihə daxilindəki rolu (məsələn, "admin", "developer")
+
+  @@unique([userId, projectId]) // Bir istifadəçi bir layihədə yalnız bir dəfə üzv ola bilər
+}
+
+// Task Modeli - Əsas iş vahidi (məsələ, tapşırıq, bug)
+model Task {
+  id               String           @id @default(uuid())
+  title            String
+  description      String?          // Artıq optionaldır
+  projectKey       String           // Layihə açarı (PROJ-1dəki PROJ)
+  project          Project          @relation(fields: [projectKey], references: [key])
+  
+  issueKey         String           @unique // PROJ-1 kimi tam açar
+  
+  taskTypeId       String           // Task tipi (Bug, Task, Story)
+  taskType         TaskType         @relation(fields: [taskTypeId], references: [id])
+
+  statusId         String           // Task statusu (To Do, In Progress, Done)
+  status           Status           @relation(fields: [statusId], references: [id])
+
+  priorityId       String?          // Task prioriteti (High, Medium, Low) - Artıq optionaldır
+  priority         Priority?        @relation(fields: [priorityId], references: [id])
+
+  assigneeId       String?          // Təyin olunan istifadəçi - Artıq optionaldır
+  assignee         User?            @relation("AssignedTo", fields: [assigneeId], references: [id])
+
+  reporterId       String           // Taskı yaradan istifadəçi
+  reporter         User             @relation("ReportedBy", fields: [reporterId], references: [id])
+
+  comments         Comment[]        // Tapşırığa aid şərhlər
+  attachments      Attachment[]     // Tapşırığa aid fayl əlavələri
+  customFieldValues CustomFieldValue[] // Tapşırığa aid fərdi sahə dəyərləri
+  taskLinks        TaskLink[]       @relation("SourceTask") // Taskın əlaqələndiyi digər tasklar (source)
+  linkedTasks      TaskLink[]       @relation("TargetTask") // Digər taskların bu taska əlaqəsi (target)
+  taskLabels       TaskLabel[]      // Taskın etiketləri
+  
+  // Sprint əlavəsi (əgər sprint funksionallığı varsa)
+  sprintId         String?          // Artıq optionaldır
+  sprint           Sprint?          @relation(fields: [sprintId], references: [id])
+
+
+  createdAt        DateTime         @default(now())
+  updatedAt        DateTime         @updatedAt
+
+  @@index([projectKey]) // Performans üçün index əlavə edildi
+  @@index([assigneeId])
+  @@index([reporterId])
+  @@index([statusId])
+  @@index([priorityId])
+}
+
+// Task Tipi Modeli (Bug, Story, Task, Epic)
+model TaskType {
+  id          String   @id @default(uuid())
+  name        String   @unique
+  description String?
+  icon        String? // Məsələn, bug üçün ikon URL-i
+  tasks       Task[]
+}
+
+// Status Modeli (To Do, In Progress, Done)
+model Status {
+  id          String   @id @default(uuid())
+  name        String   @unique
+  description String?
+  orderIndex  Int      @default(0) // Kanban boardda göstərilmə sırası
+  tasks       Task[]
+}
+
+// Priority Modeli (Highest, High, Medium, Low, Lowest)
+model Priority {
+  id          String   @id @default(uuid())
+  name        String   @unique
+  description String?
+  level       Int      @unique // Prioritet səviyyəsi (məsələn, 5-ən yüksək, 1-ən aşağı)
+  tasks       Task[]
+}
+
+// Comment Modeli - Task üzərindəki şərhlər
+model Comment {
+  id        String   @id @default(uuid())
+  text      String
+  taskId    String
+  task      Task     @relation(fields: [taskId], references: [id], onDelete: Cascade)
+  authorId  String
+  author    User     @relation(fields: [authorId], references: [id])
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+// Attachment Modeli - Taska əlavə edilmiş fayllar
+model Attachment {
+  id        String   @id @default(uuid())
+  filename  String
+  fileUrl   String   // Faylın saxlama yeri (Cloudinary, S3 URL-i)
+  fileSize  Int?     // Artıq optionaldır
+  fileType  String?  // Artıq optionaldır
+  taskId    String
+  task      Task     @relation(fields: [taskId], references: [id], onDelete: Cascade)
+  uploadedBy String // Yükləyən istifadəçi
+  uploader  User     @relation("UploadedBy", fields: [uploadedBy], references: [id])
+
+  createdAt DateTime @default(now())
+}
+
+// TaskLink Modeli - Tasklar arasındakı əlaqələr (məsələn, "blocks", "relates to")
+model TaskLink {
+  id           String     @id @default(uuid())
+  sourceTaskId String
+  sourceTask   Task       @relation("SourceTask", fields: [sourceTaskId], references: [id], onDelete: Cascade)
+  targetTaskId String
+  targetTask   Task       @relation("TargetTask", fields: [targetTaskId], references: [id], onDelete: Cascade)
+  linkType     LinkType?  // Enum LinkType (Blocks, RelatesTo, Duplicates, etc.) - Artıq optionaldır
+
+  @@unique([sourceTaskId, targetTaskId, linkType]) // Eyni əlaqə təkrar olmasın
+}
+
+enum LinkType {
+  BLOCKS
+  RELATES_TO
+  DUPLICATES
+  IS_BLOCKED_BY
+  // Digər əlaqə tipləri əlavə oluna bilər
+}
+
+// Label Modeli - Etiketlər (məsələn, "bug", "feature", "urgent")
+model Label {
+  id          String      @id @default(uuid())
+  name        String      @unique
+  description String?     // Artıq optionaldır
+  color       String?     // Artıq optionaldır (hex code)
+
+  taskLabels TaskLabel[] // Çox-çox əlaqə üçün
+}
+
+// TaskLabel Modeli - Task və Label arasında çox-çox əlaqə
+model TaskLabel {
+  taskId    String
+  task      Task   @relation(fields: [taskId], references: [id], onDelete: Cascade)
+  labelId   String
+  label     Label  @relation(fields: [labelId], references: [id], onDelete: Cascade)
+
+  @@id([taskId, labelId]) // İki fieldin birləşməsi primary key olur
+}
+
+//---
+
+//## Custom Field (Dinamik Sütun) Modelleri
+
+// CustomField Modeli - Fərdi sütunun meta-məlumatı
+model CustomField {
+  id          String            @id @default(uuid())
+  name        String            // Custom Field adı - bu məcburidir
+  type        CustomFieldType   // Custom Field tipi - bu məcburidir
+  description String?           // Artıq optionaldır
+  projectId   String?           // Əgər yalnız müəyyən bir layihəyə aiddirsə - Artıq optionaldır
+  project     Project?          @relation(fields: [projectId], references: [id])
+  isRequired  Boolean           @default(false) // Bu sahə məcburi olsunmu?
+  orderIndex  Int               @default(0) // Artıq optionaldır, default dəyəri var
+
+  // Custom Field-in dəyərləri
+  customFieldValues CustomFieldValue[]
+  // Dropdown tipi üçün seçimlər
+  dropdownOptions   DropdownOption[]
+
+  createdAt   DateTime          @default(now())
+  updatedAt   DateTime          @updatedAt
+}
+
+// CustomFieldType Enum - Fərdi sütun tipləri
+enum CustomFieldType {
+  SHORT_TEXT    // Qısa mətn
+  PARAGRAPH     // Uzun mətn
+  TIMESTAMP     // Tarix və Saat
+  DROPDOWN      // Açılan menyu
+  DATE          // Yalnız Tarix
+  NUMBER        // Rəqəm
+  LABELS        // Etiketlər (TaskLabel vasitəsilə Task-a bağlıdır)
+  CHECKBOX      // Bəli/Xeyr
+  PEOPLE        // İstifadəçi seçimi
+  URL           // URL ünvanı
+}
+
+// CustomFieldValue Modeli - Fərdi sütun dəyərlərini saxlayır
+model CustomFieldValue {
+  id             String    @id @default(uuid())
+  taskId         String
+  task           Task      @relation(fields: [taskId], references: [id], onDelete: Cascade)
+  customFieldId  String
+  customField    CustomField @relation(fields: [customFieldId], references: [id], onDelete: Cascade)
+
+  // Dəyər sahələri (Tipə görə yalnız biri doldurulur, qalanları null qalır)
+  stringValue    String?
+  numberValue    Float?
+  datetimeValue  DateTime?
+  booleanValue   Boolean?
+  
+  // Xüsusi tiplər üçün əlaqələr
+  dropdownOptionId String? // Dropdown seçimi üçün
+  dropdownOption   DropdownOption? @relation(fields: [dropdownOptionId], references: [id])
+  
+  userId         String?   // People seçimi üçün
+  user           User?     @relation(fields: [userId], references: [id])
+
+  createdAt      DateTime  @default(now())
+  updatedAt      DateTime  @updatedAt
+
+  @@unique([taskId, customFieldId]) // Bir Task üçün eyni CustomField-in yalnız bir dəyəri ola bilər
+}
+
+// DropdownOption Modeli - CustomField-in DROPDOWN tipi üçün seçimlər
+model DropdownOption {
+  id             String             @id @default(uuid())
+  customFieldId  String
+  customField    CustomField        @relation(fields: [customFieldId], references: [id], onDelete: Cascade)
+  value          String             // Seçim dəyəri - bu məcburidir
+  orderIndex     Int                @default(0) // Artıq optionaldır, default dəyəri var
+
+  customFieldValues CustomFieldValue[] // Bu seçimi istifadə edən dəyərlər
+}
+
+//---
+
+//## Agile / Sprint Modelleri (Əlavə)
+
+// Sprint Modeli - Agile sprintləri üçün
+model Sprint {
+  id          String      @id @default(uuid())
+  name        String
+  goal        String?     // Artıq optionaldır
+  startDate   DateTime
+  endDate     DateTime
+  state       SprintState @default(UPCOMING) // Upcoming, Active, Closed
+  projectId   String     // Hansı layihəyə aiddir
+  project     Project    @relation("ProjectSprints", fields: [projectId], references: [id])
+
+  tasks       Task[]     // Bu sprintə aid tasklar
+
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+enum SprintState {
+  UPCOMING
+  ACTIVE
+  CLOSED
+}
+
+// Team Modeli - Komandalar üçün (Custom Field ola bilər)
+model Team {
+  id          String         @id @default(uuid())
+  name        String         @unique
+  description String?        // Artıq optionaldır
+  members     TeamMembership[] // Komanda üzvləri
+
+  createdAt   DateTime       @default(now())
+  updatedAt   DateTime       @updatedAt
+}
+
+// TeamMembership Modeli - İstifadəçi və komanda arasında çox-çox əlaqə
+model TeamMembership {
+  userId    String
+  user      User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  teamId    String
+  team      Team   @relation(fields: [teamId], references: [id], onDelete: Cascade)
+  
+  @@id([userId, teamId]) // Bir istifadəçi bir komandada yalnız bir dəfə üzv ola bilər
+}
